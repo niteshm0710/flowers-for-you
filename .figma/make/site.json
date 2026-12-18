@@ -1,0 +1,10 @@
+{
+  "description": "Explore a responsive 3D flower meadow with ten flower species, interactive camera controls, and a changing day-to-night sky filled with glowing blooms and fireflies.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
